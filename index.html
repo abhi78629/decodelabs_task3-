@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abhishek | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="site-header__logo">Abhishek</div>
+    <div class="site-header__actions">
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">Dark Mode</button>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <nav class="site-header__nav" id="site-navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__content">
+        <div class="hero__copy">
+          <span class="hero__badge">Open to Internships</span>
+          <p class="hero__eyebrow">BTech AI/ML student | Aspiring AI Engineer</p>
+          <h1 class="hero__title">Hi, I'm Abhishek</h1>
+          <p class="hero__subtitle">I design and build modern AI-powered web experiences with a focus on practical products, clean interfaces, and strong fundamentals.</p>
+          <div class="hero__actions">
+            <a href="#projects" class="button button--primary">View My Work</a>
+            <button class="button button--secondary hero__hello-button" type="button">Say Hello</button>
+            <a href="assets/abhishek-resume.pdf" class="button button--secondary" download>Download Resume</a>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__profile">
+            <span class="hero__profile-initials">AK</span>
+          </div>
+          <div class="hero__stat hero__stat--top">AI/ML Focus</div>
+          <div class="hero__stat hero__stat--bottom">Full-Stack Builder</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+      <h2>About Me</h2>
+      <p>BTech AI/ML student at Manav Rachna University, entering 3rd year. Passionate about applied AI Engineering with a focus on LLM APIs, Retrieval-Augmented Generation (RAG), and AI agents. Currently building real-world AI projects, strengthening my full-stack development skills, and preparing for software engineering placements.</p>
+    </section>
+
+    <!-- PROJECTS GRID -->
+    <section id="projects" class="projects">
+      <h2>Projects</h2>
+      <div class="projects__grid">
+
+        <article class="card">
+          <div class="card__media card__media--gradient card__media--one"></div>
+          <div class="card__body">
+            <p class="card__tag">AI Agent</p>
+            <h3 class="card__title">Project One</h3>
+            <p class="card__text">Short description of what it does.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__media card__media--gradient card__media--two"></div>
+          <div class="card__body">
+            <p class="card__tag">RAG App</p>
+            <h3 class="card__title">Project Two</h3>
+            <p class="card__text">Short description of what it does.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__media card__media--gradient card__media--three"></div>
+          <div class="card__body">
+            <p class="card__tag">Dashboard</p>
+            <h3 class="card__title">Project Three</h3>
+            <p class="card__text">Short description of what it does.</p>
+          </div>
+        </article>
+
+        <article class="card project-card project-card--hidden">
+          <div class="card__media card__media--gradient card__media--one"></div>
+          <div class="card__body">
+            <p class="card__tag">Automation</p>
+            <h3 class="card__title">Project Four</h3>
+            <p class="card__text">Short description of what it does.</p>
+          </div>
+        </article>
+
+        <article class="card project-card project-card--hidden">
+          <div class="card__media card__media--gradient card__media--two"></div>
+          <div class="card__body">
+            <p class="card__tag">Analytics</p>
+            <h3 class="card__title">Project Five</h3>
+            <p class="card__text">Short description of what it does.</p>
+          </div>
+        </article>
+
+        <article class="card project-card project-card--hidden">
+          <div class="card__media card__media--gradient card__media--three"></div>
+          <div class="card__body">
+            <p class="card__tag">Portfolio</p>
+            <h3 class="card__title">Project Six</h3>
+            <p class="card__text">Short description of what it does.</p>
+          </div>
+        </article>
+
+      </div>
+      <button class="projects__toggle button button--secondary" type="button" aria-expanded="false">Show More Projects</button>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills">
+      <h2>Skills</h2>
+      <div class="skills__grid">
+        <article class="skill-card">
+          <div class="skill-card__icon">Py</div>
+          <div class="skill-card__content">
+            <div class="skill-card__header">
+              <h3>Python</h3>
+              <span>90%</span>
+            </div>
+            <div class="skill-card__bar"><span class="skill-card__fill skill-card__fill--python"></span></div>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card__icon">Jv</div>
+          <div class="skill-card__content">
+            <div class="skill-card__header">
+              <h3>Java</h3>
+              <span>80%</span>
+            </div>
+            <div class="skill-card__bar"><span class="skill-card__fill skill-card__fill--java"></span></div>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card__icon">UI</div>
+          <div class="skill-card__content">
+            <div class="skill-card__header">
+              <h3>HTML/CSS</h3>
+              <span>95%</span>
+            </div>
+            <div class="skill-card__bar"><span class="skill-card__fill skill-card__fill--web"></span></div>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card__icon">ML</div>
+          <div class="skill-card__content">
+            <div class="skill-card__header">
+              <h3>Machine Learning</h3>
+              <span>85%</span>
+            </div>
+            <div class="skill-card__bar"><span class="skill-card__fill skill-card__fill--ml"></span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="site-footer">
+    <div class="site-footer__content">
+      <p class="site-footer__title">Let's build something sharp.</p>
+      <p>Contact: <a href="mailto:ak0315641@gmail.com">ak0315641@gmail.com</a></p>
+      <div class="site-footer__links">
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">X</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">Top</button>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
